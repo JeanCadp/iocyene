@@ -25,4 +25,8 @@ Thumbs.db
 # Vercel
 .vercel/
 
+# Template kit (não versionar no repositório deste cliente)
+_template-kit/
+_template-kit.zip
+
 

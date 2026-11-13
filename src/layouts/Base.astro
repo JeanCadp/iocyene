@@ -3,6 +3,16 @@ import { agenda } from '../data/agenda';
 import { site } from '../data/site';
 import '../styles/global.css';
 
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = site.meta.title,
+  description = site.meta.description,
+} = Astro.props;
+
 const canonicalUrl = new URL(Astro.url.pathname, site.siteUrl).href;
 const ogImageUrl = new URL('/og.jpg', site.siteUrl).href;
 
@@ -63,8 +73,8 @@ const jsonLd = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{site.meta.title}</title>
-    <meta name="description" content={site.meta.description} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
     <meta name="theme-color" content={site.themeColor} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
