@@ -26,19 +26,17 @@ export const linksBio = {
     {
       id: 'site',
       titulo: 'Visite meu site',
-      subtitulo: 'Conheça meu trabalho, abordagem e dúvidas frequentes',
+      subtitulo: 'Conheça meu trabalho',
       href: '/',
       externo: false,
-      destaque: false,
       icone: 'site',
     },
     {
       id: 'whatsapp',
       titulo: 'Agende sua consulta',
-      subtitulo: 'Conversar diretamente pelo WhatsApp',
+      subtitulo: 'Fale comigo no WhatsApp',
       href: site.whatsappUrl,
       externo: true,
-      destaque: true,
       icone: 'whatsapp',
     },
     {
@@ -47,7 +45,6 @@ export const linksBio = {
       subtitulo: site.instagram,
       href: site.instagramUrl,
       externo: true,
-      destaque: false,
       icone: 'instagram',
     },
     {
@@ -56,16 +53,14 @@ export const linksBio = {
       subtitulo: 'Terças, quintas e sábados',
       href: '/#agenda',
       externo: false,
-      destaque: false,
       icone: 'agenda',
     },
     {
       id: 'localizacao',
-      titulo: 'Consultórios em Goiânia',
-      subtitulo: 'Setor Sul (Revine) e Jardim América (ISPB)',
+      titulo: 'Locais de atendimento',
+      subtitulo: 'Clínica Revine e ISPB',
       href: '/#localizacao',
       externo: false,
-      destaque: false,
       icone: 'mapa',
     },
   ] as ItemLinkBio[],
@@ -74,3 +69,4 @@ export const linksBio = {
     local: `${site.cidade} · Presencial e Online`,
   },
 } as const;
+
