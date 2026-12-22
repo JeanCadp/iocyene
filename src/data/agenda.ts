@@ -41,12 +41,12 @@ export const agenda: ItemAgenda[] = [
   {
     dia: 'Sábado',
     dayOfWeekSchema: 'Saturday',
-    localPresencial: 'Instituto Superior de Psicanálise do Brasil (Jardim América)',
+    localPresencial: 'Instituto Superior de Psicanálise do Brasil (Setor Marista)',
     linhas: [
       {
         rotulo: 'Presencial e online',
         horarios: ['10h', '11h', '12h'],
-        nota: 'Presencial no Instituto Superior de Psicanálise do Brasil · Jardim América',
+        nota: 'Presencial no Instituto Superior de Psicanálise do Brasil · Setor Marista',
       },
     ],
   },
@@ -65,7 +65,7 @@ export function formatarResumoModalidade(
   separador = ' | ',
 ): string {
   if (modalidade === 'presencial') {
-    return 'Terça-feira (15h às 18h · Setor Sul) e Sábado (10h às 12h · Jardim América)';
+    return 'Terça-feira (15h às 18h · Setor Sul) e Sábado (10h às 12h · Setor Marista)';
   }
   return 'Terça-feira (15h às 20h), Quinta-feira (16h às 18h) e Sábado (10h às 12h)';
 }
