@@ -41,12 +41,12 @@ export const agenda: ItemAgenda[] = [
   {
     dia: 'Sábado',
     dayOfWeekSchema: 'Saturday',
-    localPresencial: 'Instituto Superior de Psicanálise do Brasil (Setor Marista)',
+    localPresencial: 'ISPB-Asgard (Setor Marista)',
     linhas: [
       {
         rotulo: 'Presencial e online',
         horarios: ['10h', '11h', '12h'],
-        nota: 'Presencial no Instituto Superior de Psicanálise do Brasil · Setor Marista',
+        nota: 'Presencial no ISPB-Asgard · Setor Marista',
       },
     ],
   },

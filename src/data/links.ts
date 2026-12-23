@@ -58,7 +58,7 @@ export const linksBio = {
     {
       id: 'localizacao',
       titulo: 'Locais de atendimento',
-      subtitulo: 'Clínica Revine e ISPB',
+      subtitulo: 'Clínica Revine e ISPB-Asgard',
       href: '/#localizacao',
       externo: false,
       icone: 'mapa',

@@ -12,7 +12,7 @@ const whatsappUrl = `https://wa.me/${telefoneE164}?text=${encodeURIComponent(wha
 
 const enderecoIspb = {
   id: 'ispb',
-  nome: 'Instituto Superior de Psicanálise do Brasil',
+  nome: 'ISPB-Asgard',
   dia: 'Sábado',
   diasResumo: 'Sábado · 10h às 12h',
   modalidade: 'Presencial e online',
@@ -24,9 +24,9 @@ const enderecoIspb = {
   linha2: 'Goiânia – GO · CEP 74150-020',
   completo: 'Rua 15, 1944 · Setor Marista · Goiânia – GO · CEP 74150-020',
   mapsUrl:
-    'https://www.google.com/maps?q=Rua+15,+1944,+Setor+Marista,+Goi%C3%A2nia+-+GO,+74150-020',
+    'https://www.google.com/maps?q=Faculdade+AGD+ASGARD+Cursos,+Rua+15,+1944,+Setor+Marista,+Goi%C3%A2nia+-+GO',
   mapsEmbedUrl:
-    'https://www.google.com/maps/embed?pb=!3m2!1spt-BR!2sbr!4v1797972566783!5m2!1spt-BR!2sbr!6m8!1m7!1s9vQ8Vcn6M_ZbpIPX7LoQdw!2m2!1d-16.70102481089861!2d-49.26594631746602!3f218.0459500701219!4f3.4723168809642146!5f0.7820865974627469',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d955.3786055690821!2d-49.26676277148135!3d-16.701165114467763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935ef6b2a9be89d7%3A0xab092b8975213140!2sFaculdade%20AGD%20%7C%20ASGARD%20Cursos!5e0!3m2!1spt-BR!2sbr!4v1798024353668!5m2!1spt-BR!2sbr',
 };
 
 const enderecoRevine = {
